@@ -18,13 +18,15 @@
 
 ## 📁 Project Structure
 
-* scTouv_toolkit/
-* ├── qt_test_scTouv.py # main script
+* 0_app/scTouv_toolkit/
 * ├── houdini_tool/
-* │ ├── scTouv.ui # UI created in Qt Designer
-* │ └── img/
-* │ └── SCtoUV.png # image/logo
-* ├── install_and_launch.sh # startup script (Linux)
-* └── startup/
-* └── pythonrc.py # runs the tool at Houdini startup
-
+* │   ├── img/
+* │   │   ├── SCtoUV.png
+* │   │   ├── shelfIcon.png
+* │   │   └── scTouv.ui       ← Qt UI layout
+* ├── shelf/
+* │   └── SCtoUV.shelf         ← Houdini shelf tool definition
+* ├── startup/
+* │   └── pythonrc.py          ← Runs at Houdini startup
+* ├── install_and_launch.bat   ← Batch file to set up and launch Houdini
+* ├── qt_test_scTouv.py        ← Main Python script for the Houdini UI/tool logic
