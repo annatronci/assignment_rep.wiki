@@ -30,3 +30,39 @@
 * │   └── pythonrc.py          ← Runs at Houdini startup
 * ├── install_and_launch.bat   ← Batch file to set up and launch Houdini
 * ├── qt_test_scTouv.py        ← Main Python script for the Houdini UI/tool logic
+
+---
+## 🔄 Installation & Launch
+
+To install and run the app in Houdini:
+
+1. Clone the repo or copy the folder `scTouv_toolkit` to your project location.
+2. Run the startup script:
+
+---
+## 🧩 How It Works
+
+- `qt_test_scTouv.py`: Builds the UI and Houdini node network.
+- `scTouv.ui`: Created with Qt Designer. Defines the layout and button connections.
+- `pythonrc.py`: Runs at Houdini startup to ensure initialization and shelf/tool availability.
+- `SCtoUV.shelf`: Defines the shelf button that triggers the UI.
+
+---
+## 🛠️ Development Tips
+
+- UI edits should be done in `scTouv.ui` using Qt Designer.
+- Use `pyside2-uic` or `pyside6-uic` to preview and convert `.ui` if necessary.
+- Icons are located in `img/` and must be referenced correctly in `.qrc` or code.
+- Run Houdini from the batch file to ensure environment setup is correct.
+
+---
+## 🧪 Debugging
+
+- If the UI doesn't appear:
+  - Check that `qt_test_scTouv.py` is loading via the shelf button.
+  - Verify Houdini starts with the correct `pythonrc.py`.
+
+- If icons don't load:
+  - Check the relative path in `.qrc` and `.ui` files.
+
+
