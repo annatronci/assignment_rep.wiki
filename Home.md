@@ -39,7 +39,7 @@ SCtoUV is a custom Houdini tool that helps artists:
 - Export to FBX / Alembic / USD as needed
 ---
 
-<img width="1422" height="1003" alt="Screenshot 2025-09-05 at 17 31 22" src="https://github.com/user-attachments/assets/179e5c9f-8e64-40dc-80c1-0fcd64356688" />
+<img width="1422" height="900" alt="Screenshot 2025-09-05 at 17 31 22" src="https://github.com/user-attachments/assets/179e5c9f-8e64-40dc-80c1-0fcd64356688" />
 
 
 
