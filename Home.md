@@ -1,5 +1,6 @@
 # Version 2.0 
-<img width="320" height="209" alt="SCtoUV" src="https://github.com/user-attachments/assets/7473a5b6-6054-47cc-9588-aa523cc4672e" />
+<img width="300" height="169" alt="SCtoUV" src="https://github.com/user-attachments/assets/141fc3af-e35b-4955-a48b-301522e2dd59" />
+
 
 
 ### SCtoUV – Houdini Retopo + UV Transfer Tool
