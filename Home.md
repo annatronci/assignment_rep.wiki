@@ -34,12 +34,12 @@ SCtoUV is a custom Houdini tool that helps artists:
 ---
 - Click "Import" to load a geometry file
 ---
-- Once you imported you can  go inside node network and set “Quad Total Count”
+- Once you imported you can set “Quad Total Count” (5000 is default value)
 ---
 - Export to FBX / Alembic / USD as needed
 ---
 
-<img width="1422" height="1203" alt="Screenshot 2025-09-05 at 17 31 22" src="https://github.com/user-attachments/assets/179e5c9f-8e64-40dc-80c1-0fcd64356688" />
+<img width="1422" height="1003" alt="Screenshot 2025-09-05 at 17 31 22" src="https://github.com/user-attachments/assets/179e5c9f-8e64-40dc-80c1-0fcd64356688" />
 
 
 
