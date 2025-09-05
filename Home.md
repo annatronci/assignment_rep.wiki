@@ -29,7 +29,7 @@ SCtoUV is a custom Houdini tool that helps artists:
 
 # Usage
 - Use the shelf button labeled **SC to UV**
-<img width="1200" height="600" alt="Screenshot 2025-09-05 at 13 57 19" src="https://github.com/user-attachments/assets/c909dd1f-ee5a-4f4c-a851-ca9944493851" />
+<img width="1200" height="700" alt="Screenshot 2025-09-05 at 13 57 19" src="https://github.com/user-attachments/assets/c909dd1f-ee5a-4f4c-a851-ca9944493851" />
 
 ---
 - Click "Import" to load a geometry file
