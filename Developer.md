@@ -18,18 +18,30 @@
 
 ## 📁 Project Structure
 
-* 0_app/scTouv_toolkit/
-* ├── houdini_tool/
-* │   ├── img/
-* │   │   ├── SCtoUV.png
-* │   │   ├── shelfIcon.png
-* │   │   └── scTouv.ui       ← Qt UI layout
-* ├── shelf/
-* │   └── SCtoUV.shelf         ← Houdini shelf tool definition
-* ├── startup/
-* │   └── pythonrc.py          ← Runs at Houdini startup
-* ├── install_and_launch.bat   ← Batch file to set up and launch Houdini
-* ├── qt_test_scTouv.py        ← Main Python script for the Houdini UI/tool logic
+## 📁 Project Structure
+```
+5_app/
+└── scTouv_toolkit/
+    ├── __pycache__/
+    ├── houdini_tool/
+    │   ├── __pycache__/
+    │   │   └── qt_test_scTouv.cpython-311.pyc
+    │   ├── img/
+    │   │   ├── quad_remesh.jpg
+    │   │   ├── SCtoUV.png
+    │   │   └── shelfIcon.png
+    │   ├── config.json
+    │   ├── qt_test_scTouv.py          ← Main Python script for the Houdini UI/tool logic
+    │   └── scTouv.ui                  ← Qt UI layout
+    ├── shelf/
+    │   └── SCtoUV.shelf               ← Houdini shelf tool definition
+    ├── startup/
+    │   └── pythonrc.py                ← Runs at Houdini startup
+    ├── install_and_launch.bat         ← Batch file to set up and launch Houdini
+    ├── Mac_NOTES
+    ├── scTouc.qrc
+    └── install_and_launch_mac.sh
+```
 
 ---
 ## 🔄 Installation & Launch
