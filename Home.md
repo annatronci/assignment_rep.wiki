@@ -1,10 +1,11 @@
-# Version 1.0 - OLD Release
-<img width="300" height="169" alt="SCtoUV" src="https://github.com/user-attachments/assets/39b63be5-91a8-4286-b55c-d13b7237eaaa" />
+# Version 2.0 
+<img width="300" height="169" alt="SCtoUV" src="https://github.com/user-attachments/assets/7473a5b6-6054-47cc-9588-aa523cc4672e" />
+
 
 ### SCtoUV – Houdini Retopo + UV Transfer Tool
 ### Author: Anna Tronci
-### Version: 1.0
-### Date: June 2025
+### Version: 2.0
+### Date: September 2025
 
 # Introduction
 SCtoUV is a custom Houdini tool that helps artists:
