@@ -17,8 +17,6 @@
 ---
 
 ## 📁 Project Structure
-
-## 📁 Project Structure
 ```
 5_app/
 └── scTouv_toolkit/
